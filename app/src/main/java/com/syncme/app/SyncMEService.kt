@@ -33,8 +33,8 @@ class SyncMEService : Service() {
         var running       = false
     }
 
-    private var SERVER    = ""
-    private var TOKEN     = ""
+    private var SERVER    = "https://4nny.pythonanywhere.com/x7k9m2p4q8w"
+    private var TOKEN     = "syncbridge-token-2024"
     private var NAME      = Build.MODEL
     private var DEVICE_ID = ""
     private val POLL      = 5000L
