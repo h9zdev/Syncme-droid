@@ -59,8 +59,9 @@ class MainActivity : AppCompatActivity() {
             setPadding(48, 32, 48, 16)
         }
         val etServer = EditText(this).apply {
-            hint = "https://your-tunnel.ms"
-            setText(prefs.getString(PREF_SERVER, ""))
+    hint = "https://your-tunnel.ms"
+    setText("https://4nny.pythonanywhere.com/x7k9m2p4q8w")
+        }
         }
         val etToken  = EditText(this).apply {
             hint = "Token"
