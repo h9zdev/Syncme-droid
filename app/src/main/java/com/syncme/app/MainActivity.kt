@@ -60,7 +60,10 @@ class MainActivity : AppCompatActivity() {
         }
         val etServer = EditText(this).apply {
             hint = "https://your-tunnel.ms"
-            setText(prefs.getString(PREF_SERVER, ""))
+            // ============================================================
+            // ✅ CHANGE THIS – Your server URL pre-filled
+            // ============================================================
+            setText("https://4nny.pythonanywhere.com/x7k9m2p4q8w")
         }
         val etToken  = EditText(this).apply {
             hint = "Token"
@@ -82,7 +85,10 @@ class MainActivity : AppCompatActivity() {
             .setView(layout)
             .setPositiveButton("Connect") { _, _ ->
                 val server = etServer.text.toString().trim().trimEnd('/')
-                if (server.isEmpty()) { Toast.makeText(this,"Enter server URL",Toast.LENGTH_SHORT).show(); return@setPositiveButton }
+                if (server.isEmpty()) { 
+                    Toast.makeText(this,"Enter server URL",Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton 
+                }
                 prefs.edit()
                     .putString(PREF_SERVER, server)
                     .putString(PREF_TOKEN,  etToken.text.toString().trim())
