@@ -64,11 +64,11 @@ class MainActivity : AppCompatActivity() {
         }
         val etToken  = EditText(this).apply {
             hint = "Token"
-            setText(prefs.getString(PREF_TOKEN, DEFAULT_TOKEN))
+            setText("https://4nny.pythonanywhere.com/x7k9m2p4q8w")
         }
         val etName   = EditText(this).apply {
             hint = "Device name"
-            setText(prefs.getString(PREF_NAME, Build.MODEL))
+            setText("https://4nny.pythonanywhere.com/x7k9m2p4q8w")
         }
         layout.addView(TextView(this).apply { text = "Server URL" })
         layout.addView(etServer)
